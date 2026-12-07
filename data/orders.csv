@@ -1,0 +1,5 @@
+order_id,customer_name,items,total,status
+1,Sara,Kotlet,10.0,Pending
+2,ghazal,Kotlet,10.0,Preparing
+3,jack,Zereshk Polo ba Morgh,14.0,Completed
+4,mina,Kotlet,10.0,Preparing
